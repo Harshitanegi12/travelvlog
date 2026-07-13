@@ -1,0 +1,62 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--background);
+    color:var(--text);
+}
+
+:root{
+  --primary:#E67E22;
+  --primary-dark:#D35400;
+  --secondary:#F4A261;
+  --background:#FFF8F0;
+  --card:#FFFFFF;
+  --text:#2D2A26;
+  --text-light:#6B5E55;
+  --border:#F2D6B3;
+  --accent:#8D5524;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+button{
+    background:var(--primary);
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:var(--primary-dark);
+    transform:translateY(-2px);
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}

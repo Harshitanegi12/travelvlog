@@ -1,0 +1,49 @@
+.about{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:5px 10%;
+background:#f8f3ed;
+gap:60px;
+scroll-margin-top: 80px;
+}
+
+.about-image img{
+width: 370px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.about-content{
+flex:1;
+}
+
+.about-content h2{
+font-size:45px;
+color:#6b1839;
+font-family:'Playfair Display',serif;
+margin-bottom:20px;
+}
+
+.about-content p{
+font-size:18px;
+line-height:1.8;
+font-family:Poppins,sans-serif;
+margin-bottom:20px;
+color:#555;
+}
+
+.about-content button{
+padding:14px 35px;
+background:#6b1839;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.about-content button:hover{
+background:#d8b36a;
+color:#6b1839;
+}
